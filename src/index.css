@@ -1,0 +1,132 @@
+/* ── Google Fonts loaded via index.html ── */
+
+:root {
+  --cyan: #00e5ff;
+  --cyan-dim: #00b8d9;
+  --purple: #b000ff;
+  --purple-dim: #7c00b2;
+  --bg: #020210;
+  --bg2: #07071a;
+  --card-bg: rgba(7, 7, 26, 0.75);
+  --text: #e8e8ff;
+  --muted: #8888aa;
+  --border-c: rgba(0, 229, 255, 0.2);
+  --font-display: 'Orbitron', monospace;
+  --font-body: 'Poppins', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: linear-gradient(var(--cyan), var(--purple)); border-radius: 3px; }
+
+/* ── Particles canvas background ── */
+#particles-canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ── Layout ── */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+.section { padding: 100px 0; position: relative; z-index: 1; }
+
+/* ── Section headings ── */
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, var(--cyan), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-divider {
+  width: 80px; height: 3px;
+  background: linear-gradient(90deg, var(--cyan), var(--purple));
+  margin: 0 auto 16px;
+  border-radius: 2px;
+  box-shadow: 0 0 12px var(--cyan);
+}
+
+.section-sub {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 56px;
+  font-family: var(--font-ui);
+}
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 28px; border-radius: 6px;
+  font-family: var(--font-body); font-size: 0.92rem; font-weight: 600;
+  text-decoration: none; cursor: pointer; border: none;
+  transition: all 0.3s ease;
+}
+.btn-cyan {
+  background: linear-gradient(135deg, var(--cyan), var(--cyan-dim));
+  color: #000;
+  box-shadow: 0 0 20px rgba(0,229,255,0.35);
+}
+.btn-cyan:hover { box-shadow: 0 0 40px rgba(0,229,255,0.65); transform: translateY(-2px); }
+
+.btn-outline {
+  background: transparent; color: var(--cyan);
+  border: 1.5px solid var(--cyan);
+}
+.btn-outline:hover { background: rgba(0,229,255,0.08); box-shadow: 0 0 20px rgba(0,229,255,0.3); transform: translateY(-2px); }
+
+.btn-purple {
+  background: linear-gradient(135deg, var(--purple), var(--purple-dim));
+  color: #fff;
+  box-shadow: 0 0 20px rgba(176,0,255,0.35);
+}
+.btn-purple:hover { box-shadow: 0 0 40px rgba(176,0,255,0.65); transform: translateY(-2px); }
+
+/* ── Glass card ── */
+.glass {
+  background: var(--card-bg);
+  border: 1px solid var(--border-c);
+  border-radius: 16px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: all 0.3s ease;
+}
+.glass:hover {
+  border-color: rgba(0,229,255,0.45);
+  box-shadow: 0 8px 40px rgba(0,229,255,0.1);
+  transform: translateY(-4px);
+}
+
+/* ── Gradient text ── */
+.grad {
+  background: linear-gradient(135deg, var(--cyan), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+::selection { background: rgba(0,229,255,0.25); color: #fff; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
